@@ -29,4 +29,4 @@ Nel modulo 4 lo addestriamo: una versione ridotta sulla GPU gratuita di Colab e 
 
 ---
 
-Precedente: [L08](L08-maschera-causale-e-multi-testa.html) · [Programma]({{ site.baseurl }}/)
+Precedente: [L08](L08-maschera-causale-e-multi-testa.html) · Successivo: [L10 · Preparare i dati](L10-preparare-i-dati-di-addestramento.html) · [Programma]({{ site.baseurl }}/)
