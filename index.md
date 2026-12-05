@@ -32,10 +32,10 @@ Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve s
 
 | Video | Note | Demo ed esercitazioni |
 |---|---|---|
-| L06 · Dai punteggi alle probabilità: la softmax | in preparazione | |
-| L07 · Query, key e value | in preparazione | |
-| L08 · Maschera causale e attenzione multi-testa | in preparazione | |
-| L09 · Il blocco Transformer e il modello completo | in preparazione | |
+| L06 · Dai punteggi alle probabilità: la softmax | [note](lezioni/L06-softmax.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L06-softmax-demo.ipynb) · [esercitazione](esercitazioni/L06-softmax.html) |
+| L07 · Query, key e value | [note](lezioni/L07-query-key-value.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L07-L08-attenzione-a-mano-demo.ipynb) · [esercitazione](esercitazioni/L07-L08-attenzione.html) |
+| L08 · Maschera causale e attenzione multi-testa | [note](lezioni/L08-maschera-causale-e-multi-testa.html) | stessa demo ed esercitazione di L07 |
+| L09 · Il blocco Transformer e il modello completo | [note](lezioni/L09-blocco-transformer-e-modello-completo.html) | – |
 
 ### Modulo 4 · Come impara: Shakespeare e Dante
 

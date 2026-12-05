@@ -25,4 +25,4 @@ title: "L05 · Il Transformer a colpo d'occhio"
 
 ---
 
-Precedente: [L04](L04-modelli-prima-dei-transformer.html) · [Programma]({{ site.baseurl }}/)
+Precedente: [L04](L04-modelli-prima-dei-transformer.html) · Successivo: [L06 · La softmax](L06-softmax.html) · [Programma]({{ site.baseurl }}/)
