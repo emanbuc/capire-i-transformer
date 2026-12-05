@@ -25,8 +25,8 @@ Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve s
 
 | Video | Note | Demo ed esercitazioni |
 |---|---|---|
-| L04 · I modelli prima dei Transformer | in preparazione | |
-| L05 · Il Transformer a colpo d'occhio | in preparazione | |
+| L04 · I modelli prima dei Transformer | [note](lezioni/L04-modelli-prima-dei-transformer.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L04-bag-of-words-demo.ipynb) · [esercitazione](esercitazioni/L04-bag-of-words.html) |
+| L05 · Il Transformer a colpo d'occhio | [note](lezioni/L05-il-transformer-a-colpo-d-occhio.html) | – |
 
 ### Modulo 3 · Dentro l'attenzione
 

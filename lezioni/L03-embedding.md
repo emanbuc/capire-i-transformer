@@ -20,4 +20,4 @@ title: "L03 · Embedding"
 
 ---
 
-Precedente: [L02](L02-tokenizzazione.html) · [Programma]({{ site.baseurl }}/)
+Precedente: [L02](L02-tokenizzazione.html) · Successivo: [L04 · I modelli prima dei Transformer](L04-modelli-prima-dei-transformer.html) · [Programma]({{ site.baseurl }}/)
