@@ -50,7 +50,7 @@ Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve s
 
 | Video | Note | Demo ed esercitazioni |
 |---|---|---|
-| L14 · Dal modello di base all'assistente | in preparazione | |
-| L15 · Encoder, decoder ed encoder-decoder | in preparazione | |
-| L16 · Usare modelli pre-addestrati | in preparazione | |
-| L17 · I parametri di generazione | in preparazione | |
+| L14 · Dal modello di base all'assistente | [note](lezioni/L14-dal-modello-di-base-all-assistente.html) | – |
+| L15 · Encoder, decoder ed encoder-decoder | [note](lezioni/L15-encoder-decoder-ed-encoder-decoder.html) | – |
+| L16 · Usare modelli pre-addestrati | [note](lezioni/L16-usare-modelli-pre-addestrati.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L16-hugging-face-demo.ipynb) |
+| L17 · I parametri di generazione | [note](lezioni/L17-i-parametri-di-generazione.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L17-parametri-di-generazione-demo.ipynb) · [esercitazione](esercitazioni/L17-parametri-di-generazione.html) |

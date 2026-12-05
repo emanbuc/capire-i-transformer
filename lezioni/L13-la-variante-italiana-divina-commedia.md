@@ -20,4 +20,4 @@ title: "L13 · La variante italiana: la Divina Commedia"
 
 ---
 
-Precedente: [L12](L12-che-cosa-ha-imparato-il-modello.html) · [Programma]({{ site.baseurl }}/)
+Precedente: [L12](L12-che-cosa-ha-imparato-il-modello.html) · Successivo: [L14 · Dal modello di base all'assistente](L14-dal-modello-di-base-all-assistente.html) · [Programma]({{ site.baseurl }}/)
