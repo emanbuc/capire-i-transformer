@@ -1,0 +1,9 @@
+title: "Capire i Transformer"
+description: "Materiale di supporto al corso «Capire i Transformer: come un'IA impara a scrivere, da Shakespeare a Dante»"
+lang: it
+theme: minima
+header_pages:
+  - index.md
+  - risorse.md
+exclude:
+  - README.md

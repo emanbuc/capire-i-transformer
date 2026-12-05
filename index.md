@@ -1,0 +1,56 @@
+---
+layout: home
+title: Home
+---
+
+Questo sito raccoglie il materiale di supporto per gli studenti del corso **«Capire i Transformer: come un'IA impara a scrivere, da Shakespeare a Dante»**: notebook Google Colab, esercitazioni con soluzioni e brevi note per ogni video.
+
+Le lezioni complete sono disponibili sulla piattaforma lezione-online.it.
+
+## Come usare i notebook
+
+Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve solo un account Google. Le demo di addestramento usano la GPU T4 gratuita di Colab (*Runtime → Cambia tipo di runtime → T4 GPU*); tutte le altre funzionano anche senza GPU.
+
+## Programma
+
+### Modulo 1 · Dal testo ai numeri
+
+| Video | Note | Demo ed esercitazioni |
+|---|---|---|
+| L01 · Cos'è un modello GPT | [note](lezioni/L01-cos-e-un-modello-gpt.html) | – |
+| L02 · Tokenizzazione | [note](lezioni/L02-tokenizzazione.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L02-tokenizzazione-demo.ipynb) · [esercitazione](esercitazioni/L02-tokenizzazione.html) |
+| L03 · Embedding | [note](lezioni/L03-embedding.html) | [esercitazione](esercitazioni/L03-embedding.html) |
+
+### Modulo 2 · Perché i Transformer
+
+| Video | Note | Demo ed esercitazioni |
+|---|---|---|
+| L04 · I modelli prima dei Transformer | in preparazione | |
+| L05 · Il Transformer a colpo d'occhio | in preparazione | |
+
+### Modulo 3 · Dentro l'attenzione
+
+| Video | Note | Demo ed esercitazioni |
+|---|---|---|
+| L06 · Dai punteggi alle probabilità: la softmax | in preparazione | |
+| L07 · Query, key e value | in preparazione | |
+| L08 · Maschera causale e attenzione multi-testa | in preparazione | |
+| L09 · Il blocco Transformer e il modello completo | in preparazione | |
+
+### Modulo 4 · Come impara: Shakespeare e Dante
+
+| Video | Note | Demo ed esercitazioni |
+|---|---|---|
+| L10 · Preparare i dati di addestramento | in preparazione | |
+| L11 · Addestrare il modello su Shakespeare | in preparazione | |
+| L12 · Che cosa ha imparato il modello | in preparazione | |
+| L13 · La variante italiana: la Divina Commedia | in preparazione | |
+
+### Modulo 5 · Dal modello di base all'assistente
+
+| Video | Note | Demo ed esercitazioni |
+|---|---|---|
+| L14 · Dal modello di base all'assistente | in preparazione | |
+| L15 · Encoder, decoder ed encoder-decoder | in preparazione | |
+| L16 · Usare modelli pre-addestrati | in preparazione | |
+| L17 · I parametri di generazione | in preparazione | |
