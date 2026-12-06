@@ -20,7 +20,7 @@ Dal rumore al teatro: caratteri a caso → spazi e a capo → nomi in maiuscolo 
 
 ## Demo ed esercitazione
 
-- [Notebook di addestramento su Colab](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb): scegli *Runtime → Cambia tipo di runtime → T4 GPU*, poi *Esegui tutto*. Configurazione **ridotta**: i minuti stampati a ogni misura ti dicono quanto manca.
+- [Notebook di addestramento su Colab](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb): scegli *Runtime → Cambia tipo di runtime → T4 GPU*, poi *Esegui tutto*. Configurazione **ridotta**: circa 10-15 minuti sulla T4 (stima); i minuti stampati a ogni misura ti dicono quanto manca.
 - [Esercitazione](../esercitazioni/L11-addestramento.html): cambia un iperparametro e confronta.
 
 ---
