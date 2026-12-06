@@ -8,4 +8,5 @@ title: Risorse
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers/): la libreria per usare modelli pre-addestrati (modulo 5).
 - [Tiny Shakespeare](https://github.com/karpathy/char-rnn): il corpus di Shakespeare usato nelle demo.
 - [Divina Commedia sul Progetto Gutenberg](https://www.gutenberg.org/ebooks/1012): il testo usato per la variante italiana.
+- [mini-gpt-shakespeare](https://huggingface.co/emanbuc/mini-gpt-shakespeare) e [mini-gpt-dante](https://huggingface.co/emanbuc/mini-gpt-dante) su Hugging Face: i modelli del corso già addestrati, caricati dal notebook L12.
 - [Programming Transformer Neural Networks with PyTorch](https://github.com/udacity/ai-programming-python-transformers) (Udacity): il corso a cui si ispirano le demo.
