@@ -43,7 +43,7 @@ Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve s
 |---|---|---|
 | L10 · Preparare i dati di addestramento | [note](lezioni/L10-preparare-i-dati-di-addestramento.html) | [demo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L10-preparare-i-dati-demo.ipynb) · [esercitazione](esercitazioni/L10-preparare-i-dati.html) |
 | L11 · Addestrare il modello su Shakespeare | [note](lezioni/L11-addestrare-il-modello-su-shakespeare.html) | [addestramento](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb) · [esercitazione](esercitazioni/L11-addestramento.html) |
-| L12 · Che cosa ha imparato il modello | [note](lezioni/L12-che-cosa-ha-imparato-il-modello.html) | [modello completo](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L12-modello-pre-addestrato.ipynb) · [esercitazione](esercitazioni/L12-overfitting.html) |
+| L12 · Che cosa ha imparato il modello | [note](lezioni/L12-che-cosa-ha-imparato-il-modello.html) | [modello già addestrato](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L12-modello-pre-addestrato.ipynb) · [esercitazione](esercitazioni/L12-overfitting.html) |
 | L13 · La variante italiana: la Divina Commedia | [note](lezioni/L13-la-variante-italiana-divina-commedia.html) | [addestramento](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb) · [esercitazione](esercitazioni/L13-dante.html) |
 
 ### Modulo 5 · Dal modello di base all'assistente

@@ -8,9 +8,10 @@ title: "L13 · La variante italiana: la Divina Commedia"
 ## Punti chiave
 
 - Nel codice non c'è nessuna regola dell'inglese: basta cambiare il testo per cambiare lingua.
-- Il vocabolario della Commedia contiene lettere accentate assenti in Shakespeare.
-- Il testo è più corto: l'overfitting arriva prima.
-- Il modello impara bene la struttura vicina (lunghezza delle righe, righe vuote tra le terzine, parole frequenti), molto meno le relazioni lontane come le rime.
+- Il vocabolario della Commedia ha 83 caratteri (Shakespeare 65): lettere accentate, dieresi, virgolette basse.
+- Il testo è lungo circa la metà: l'overfitting arriva prima.
+- Il modello impara bene la struttura vicina (terzine separate da una riga vuota, righe di lunghezza simile, formule come "Ed elli a me:"), non le relazioni lontane come le rime.
+- Il modello completo, dopo 5.000 passi, ricopia versi veri dell'Inferno e del Paradiso: non scrive come Dante, lo sa a memoria.
 - Il messaggio del corso: **la struttura del linguaggio emerge dagli esempi**, con un solo compito, indovinare il carattere successivo.
 
 ## Demo ed esercitazione

@@ -14,13 +14,13 @@ Un passo di addestramento:
 3. **Retropropagazione:** per ogni peso, in quale direzione spostarlo.
 4. **Correzione:** un piccolo passo con l'ottimizzatore AdamW.
 
-All'inizio l'errore vale circa **4,2**, cioè ln(65): è il valore di chi tira a indovinare tra 65 caratteri.
+All'inizio l'errore vale poco più di **4**: ln(65) ≈ 4,17 è il valore di chi tira a indovinare tra 65 caratteri. Nella configurazione ridotta l'errore di validazione scende fino a circa **1,5**.
 
 Dal rumore al teatro: caratteri a caso → spazi e a capo → nomi in maiuscolo seguiti da due punti → parole vere → battute plausibili. Nessuno ha spiegato al modello che cosa sia una parola.
 
 ## Demo ed esercitazione
 
-- [Notebook di addestramento su Colab](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb): scegli *Runtime → Cambia tipo di runtime → T4 GPU*, poi *Esegui tutto*. Configurazione **ridotta**.
+- [Notebook di addestramento su Colab](https://colab.research.google.com/github/emanbuc/capire-i-transformer/blob/main/notebook/L11-L13-addestramento.ipynb): scegli *Runtime → Cambia tipo di runtime → T4 GPU*, poi *Esegui tutto*. Configurazione **ridotta**: i minuti stampati a ogni misura ti dicono quanto manca.
 - [Esercitazione](../esercitazioni/L11-addestramento.html): cambia un iperparametro e confronta.
 
 ---

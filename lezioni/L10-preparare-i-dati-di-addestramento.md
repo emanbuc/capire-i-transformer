@@ -23,7 +23,7 @@ title: "L10 · Preparare i dati di addestramento"
 | Teste | 6 | 12 |
 | Contesto | 256 | 256 |
 | Parametri | circa 11 milioni | circa 71 milioni |
-| Passi | 3.000 | 5.000 |
+| Passi | 2.000 | 5.000 |
 | GPU | T4 gratuita | A100 o L4 (già addestrata dal docente) |
 
 ## Demo ed esercitazione
