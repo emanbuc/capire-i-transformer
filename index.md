@@ -5,8 +5,6 @@ title: Home
 
 Questo sito raccoglie il materiale di supporto per gli studenti del corso **«Capire i Transformer: come un'IA impara a scrivere, da Shakespeare a Dante»**: notebook Google Colab, esercitazioni con soluzioni e brevi note per ogni video.
 
-Le lezioni complete sono disponibili sulla piattaforma lezione-online.it.
-
 ## Come usare i notebook
 
 Ogni notebook si apre su Google Colab con il pulsante «Open in Colab». Serve solo un account Google. Le demo di addestramento usano la GPU T4 gratuita di Colab (*Runtime → Cambia tipo di runtime → T4 GPU*); tutte le altre funzionano anche senza GPU.
